@@ -211,15 +211,26 @@
       "mon": 436
     },
     "taku7664/jbro-webd": {
-      "exp": 13250,
+      "exp": 13750,
       "caught": true,
       "species": 582,
       "stars": 0,
-      "commits": 53,
+      "commits": 55,
       "merges": 0,
       "alive": true,
-      "level": 21,
+      "level": 22,
       "mon": 582
+    },
+    "taku7664/MZ-AI": {
+      "exp": 1250,
+      "caught": true,
+      "species": 572,
+      "stars": 0,
+      "commits": 5,
+      "merges": 0,
+      "alive": true,
+      "level": 11,
+      "mon": 572
     }
   },
   "dex": {
@@ -315,6 +326,10 @@
       "seen": true,
       "caught": true
     },
+    "572": {
+      "seen": true,
+      "caught": true
+    },
     "582": {
       "seen": true,
       "caught": true
@@ -345,9 +360,9 @@
     }
   },
   "trainer": {
-    "grassExp": 34300
+    "grassExp": 34400
   },
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "exp": {
     "commitOwn": 250,
     "commitExternal": 600,
