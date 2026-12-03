@@ -222,14 +222,14 @@
       "mon": 582
     },
     "taku7664/MZ-AI": {
-      "exp": 1250,
+      "exp": 2750,
       "caught": true,
       "species": 572,
       "stars": 0,
-      "commits": 5,
+      "commits": 11,
       "merges": 0,
       "alive": true,
-      "level": 11,
+      "level": 15,
       "mon": 572
     }
   },
@@ -360,9 +360,9 @@
     }
   },
   "trainer": {
-    "grassExp": 34400
+    "grassExp": 34500
   },
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "exp": {
     "commitOwn": 250,
     "commitExternal": 600,
