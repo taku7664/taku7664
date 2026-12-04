@@ -6,7 +6,7 @@
 <td align="center" valign="bottom" width="146" height="64"><a href="https://wantaekchoi.github.io/pokerepo/?u=taku7664&m=508" title="Stoutland in the Dex"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/508.png" width="64" height="64" alt="stoutland"></a></td>
 <td align="center" valign="bottom" width="146" height="64"><a href="https://wantaekchoi.github.io/pokerepo/?u=taku7664&m=289" title="Slaking in the Dex"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/289.png" width="64" height="64" alt="slaking"></a></td>
 <td align="center" valign="bottom" width="146" height="64"><a href="https://wantaekchoi.github.io/pokerepo/?u=taku7664&m=519" title="Pidove in the Dex"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/519.png" width="64" height="64" alt="pidove"></a></td>
-<td align="center" valign="bottom" width="146" height="64"><a href="https://wantaekchoi.github.io/pokerepo/?u=taku7664&m=582" title="Vanillite in the Dex"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/582.png" width="64" height="64" alt="vanillite"></a></td>
+<td align="center" valign="bottom" width="146" height="64"><a href="https://wantaekchoi.github.io/pokerepo/?u=taku7664&m=262" title="Mightyena in the Dex"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/262.png" width="64" height="64" alt="mightyena"></a></td>
 </tr>
 <tr>
 <td align="center" valign="top" nowrap><a href="https://wantaekchoi.github.io/pokerepo/?u=taku7664&m=169"><b>Crobat</b></a><br><sub>Lv.92</sub><br><sub><a href="https://github.com/Scarecrow37/VanishingGround" title="Scarecrow37/VanishingGround">VanishingGr…</a></sub></td>
@@ -14,7 +14,7 @@
 <td align="center" valign="top" nowrap><a href="https://wantaekchoi.github.io/pokerepo/?u=taku7664&m=508"><b>Stoutland</b></a><br><sub>Lv.50</sub><br><sub><a href="https://github.com/2024-4Q-Super-Project-Team/The-Project-J" title="2024-4Q-Super-Project-Team/The-Project-J">The-Project…</a></sub></td>
 <td align="center" valign="top" nowrap><a href="https://wantaekchoi.github.io/pokerepo/?u=taku7664&m=289"><b>Slaking</b></a><br><sub>Lv.46</sub><br><sub><a href="https://github.com/taku7664/JBroEngine" title="taku7664/JBroEngine">JBroEngine</a></sub></td>
 <td align="center" valign="top" nowrap><a href="https://wantaekchoi.github.io/pokerepo/?u=taku7664&m=519"><b>Pidove</b></a><br><sub>Lv.18</sub><br><sub><a href="https://github.com/taku7664/SimpleMyRoom" title="taku7664/SimpleMyRoom">SimpleMyRoom</a></sub></td>
-<td align="center" valign="top" nowrap><a href="https://wantaekchoi.github.io/pokerepo/?u=taku7664&m=582"><b>Vanillite</b></a><br><sub>Lv.22</sub><br><sub><a href="https://github.com/taku7664/jbro-webd" title="taku7664/jbro-webd">jbro-webd</a></sub></td>
+<td align="center" valign="top" nowrap><a href="https://wantaekchoi.github.io/pokerepo/?u=taku7664&m=262"><b>Mightyena</b></a><br><sub>Lv.43</sub><br><sub><a href="https://github.com/taku7664/d-AI-so" title="taku7664/d-AI-so">d-AI-so</a></sub></td>
 </tr>
 </table>
 
