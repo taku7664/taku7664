@@ -74,7 +74,7 @@
       "stars": 0,
       "commits": 381,
       "merges": 0,
-      "alive": true,
+      "alive": false,
       "level": 45,
       "mon": 185
     },
@@ -387,9 +387,9 @@
     }
   },
   "trainer": {
-    "grassExp": 28400
+    "grassExp": 23400
   },
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "exp": {
     "commitOwn": 250,
     "commitExternal": 600,

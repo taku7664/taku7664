@@ -58,11 +58,7 @@
     <rect x="118" y="104" width="59" height="6" rx="3" fill="#B6A136"/>
     <text x="118" y="126" class="repo">JBroEngine_old</text>
     <text x="260" y="22" class="no">No.185</text>
-    <g transform="translate(10,10)">
-      <rect width="58" height="18" rx="9" fill="#0d1117" fill-opacity=".75" stroke="#30363d"/>
-      <path d="M9,4.5 h6 l-1.2,3.6 l2.4,2.4 h-8.4 l2.4,-2.4 z M12,10.5 v4" fill="#c9d1d9" stroke="#c9d1d9" stroke-width="1" stroke-linejoin="round"/>
-      <text x="21" y="12.8" class="pin">Pinned</text>
-    </g>
+    
     
   </g>
 </svg>
