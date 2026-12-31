@@ -233,14 +233,14 @@
       "mon": 572
     },
     "taku7664/jbro-skills": {
-      "exp": 16100,
+      "exp": 20150,
       "caught": true,
       "species": 273,
       "stars": 0,
-      "commits": 56,
-      "merges": 7,
+      "commits": 71,
+      "merges": 8,
       "alive": true,
-      "level": 27,
+      "level": 29,
       "mon": 275
     }
   },
@@ -387,9 +387,9 @@
     }
   },
   "trainer": {
-    "grassExp": 18750
+    "grassExp": 18300
   },
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "exp": {
     "commitOwn": 250,
     "commitExternal": 600,
